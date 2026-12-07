@@ -1,2 +1,4 @@
-NEXT_PUBLIC_SUPABASE_URL=https://oftnykgkggcfvnwqzyma.supabase.co
-NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=sb_publishable_yg6nPwxTWmV40l1sgE_Cjw_Cao3m6T1
+window.CAMPUS_CONFIG = {
+  url: 'https://oftnykgkggcfvnwqzyma.supabase.co',
+  key: 'sb_publishable_yg6nPwxTWmV40l1sgE_Cjw_Cao3m6T1'
+};
